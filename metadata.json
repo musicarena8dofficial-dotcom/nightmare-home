@@ -1,0 +1,6 @@
+{
+  "name": "Nightmare Home",
+  "description": "A first-person 3D survival horror escape game. Find four tools across five haunted rooms, stay quiet, hide in wardrobes, and unlock the front door before he finds you.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
